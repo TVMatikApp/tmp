@@ -1,0 +1,98 @@
+[
+  {
+    "id": "collection-kids-yayin-aglari",
+    "title": "Çocuk Yayın Ağları",
+    "folders": [
+      {
+        "id": "folder-ik3rmk",
+        "title": "Cartoon Network",
+        "sources": [
+          { "type": null, "genre": null, "title": "Popüler Diziler", "sortBy": "popularity.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "56", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yeni Diziler", "sortBy": "first_air_date.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "56", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yüksek Puanlı Diziler", "sortBy": "vote_average.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 5, "withNetworks": "56", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "focusGifUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-cartoon-network.jpg",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-cartoon-network.jpg"
+      },
+      {
+        "id": "folder-293thj",
+        "title": "Disney Channel",
+        "sources": [
+          { "type": null, "genre": null, "title": "Popüler Diziler", "sortBy": "popularity.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "54", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yeni Diziler", "sortBy": "first_air_date.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "54", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yüksek Puanlı Diziler", "sortBy": "vote_average.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 5, "withNetworks": "54", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "focusGifUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-channel.jpg",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-channel.jpg"
+      },
+      {
+        "id": "folder-y8u1k0",
+        "title": "Disney Junior",
+        "sources": [
+          { "type": null, "genre": null, "title": "Popüler Diziler", "sortBy": "popularity.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "281", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yeni Diziler", "sortBy": "first_air_date.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "281", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yüksek Puanlı Diziler", "sortBy": "vote_average.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 5, "withNetworks": "281", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "focusGifUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-junior.jpg",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-junior.jpg"
+      },
+      {
+        "id": "folder-aashde",
+        "title": "Disney XD",
+        "sources": [
+          { "type": null, "genre": null, "title": "Popüler Diziler", "sortBy": "popularity.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "44", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yeni Diziler", "sortBy": "first_air_date.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "44", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yüksek Puanlı Diziler", "sortBy": "vote_average.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 5, "withNetworks": "44", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "focusGifUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-xd.jpg",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-disney-xd.jpg"
+      },
+      {
+        "id": "folder-tzgya7",
+        "title": "Nickelodeon",
+        "sources": [
+          { "type": null, "genre": null, "title": "Popüler Diziler", "sortBy": "popularity.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "13", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yeni Diziler", "sortBy": "first_air_date.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 1, "withNetworks": "13", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" },
+          { "type": null, "genre": null, "title": "Yüksek Puanlı Diziler", "sortBy": "vote_average.desc", "tmdbId": null, "addonId": null, "filters": { "voteCountGte": 5, "withNetworks": "13", "withOriginalLanguage": "en" }, "sortHow": null, "provider": "tmdb", "catalogId": null, "mediaType": "TV", "traktListId": null, "tmdbSourceType": "DISCOVER" }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "focusGifUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-nickelodeon.jpg",
+        "catalogSources": [],
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/yayin-aglari-nickelodeon.jpg"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "backdropImageUrl": null,
+    "focusGlowEnabled": true
+  }
+]
