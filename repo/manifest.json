@@ -29,6 +29,18 @@
       "supportsSearch": true,
       "catalogs": [
         {
+          "id": "tx.tr.topx.movie",
+          "name": "Türkiye Top 10",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "tx.tr.topx.series",
+          "name": "Türkiye Top 10",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
           "id": "nvk-f64966",
           "name": "Gündemdeki Filmler",
           "type": "movie",
