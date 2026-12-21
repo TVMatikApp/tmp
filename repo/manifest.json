@@ -78,13 +78,13 @@
         },
         {
           "id": "tx.tr.crunchyroll.movie",
-          "name": "Crunchyroll Top 10",
+          "name": "Anime Top 10",
           "type": "movie",
           "supportsPagination": true
         },
         {
           "id": "tx.tr.crunchyroll.series",
-          "name": "Crunchyroll Top 10",
+          "name": "Anime Top 10",
           "type": "series",
           "supportsPagination": true
         },
