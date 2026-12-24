@@ -20,7 +20,7 @@
       "enabled": true,
       "supportedTypes": [
         "movie",
-        "tv"
+        "series"
       ],
       "contentLanguage": [
         "tr"
@@ -528,7 +528,7 @@
       "enabled": true,
       "supportedTypes": [
         "movie",
-        "tv"
+        "series"
       ],
       "contentLanguage": [
         "tr"
