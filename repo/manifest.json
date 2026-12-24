@@ -875,5 +875,41 @@
       "enabled": false,
       "priority": 3
     }
+  ],
+   "subtitles": [
+    {
+      "id": "subtitle.opensubtitles",
+      "name": "OpenSubtitles",
+      "description": "OpenSubtitles altyazı kaynağı.",
+      "manifest": "https://opensubtitles-v3.strem.io/manifest.json",
+      "logo": "https://avatars.githubusercontent.com/u/344905757?v=4",
+      "pluginType": "subtitle",
+      "enabled": true,
+      "priority": 1
+    }
+  ],
+  "badges": [
+    {
+      "id": "badge.tvmatik.textwhite",
+      "name": "TVMatik Badge TextWhite",
+      "description": "Saydam arkaplan beyaz font.",
+      "manifest": "https://raw.githubusercontent.com/tvmatikapp/tmp/refs/heads/main/repo/badges.json",
+      "logo": "https://avatars.githubusercontent.com/u/344905757?v=4",
+      "pluginType": "badge",
+      "enabled": true,
+      "priority": 1
+    }
+  ],
+  "posters": [
+    {
+      "id": "poster.btttr.custom",
+      "name": "Btttr custom poster",
+      "description": "Btttr özel poster deseni",
+      "manifest": "https://btttr.cc/poster-qa/imdb/poster-default/{imdb_id}.jpg?lang=tr&rs=IM",
+      "logo": "https://avatars.githubusercontent.com/u/344905757?v=4",
+      "pluginType": "poster",
+      "enabled": true,
+      "priority": 1
+    }
   ]
 }
