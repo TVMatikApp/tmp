@@ -95,7 +95,7 @@
           "supportsPagination": true
         },
         {
-          "id": "nvk-411117",
+           "id": "nvk-411117",
           "name": "En Yüksek Puanlı Filmler",
           "type": "movie",
           "supportsPagination": true
@@ -846,7 +846,7 @@
   ],
   "plugins": [
     {
-      "id": "scraper.izlelan",
+      "id": "plugin.scraper.izlelan",
       "name": "izlelan",
       "description": "izlelan kaynakları.",
       "manifest": "https://izlelan.com/manifest.json",
@@ -856,24 +856,34 @@
       "priority": 1
     },
     {
-      "id": "scraper.bigbullapp",
+      "id": "plugin.scraper.justelemir",
+      "name": "Justelemir",
+      "description": "Justelemir kaynakları.",
+      "manifest": "https://raw.githubusercontent.com/justemir84/justiesel-84/refs/heads/main/manifest.json",
+      "logo": "https://avatars.githubusercontent.com/u/99847357?v=4",
+      "pluginType": "scraper",
+      "enabled": true,
+      "priority": 2
+    },
+    {
+      "id": "plugin.scraper.bigbullapp",
       "name": "BigBullApp",
       "description": "BigBullApp kaynakları.",
       "manifest": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/refs/heads/master/nuvio/manifest.json",
       "logo": "https://avatars.githubusercontent.com/u/99847357?v=4",
       "pluginType": "scraper",
       "enabled": false,
-      "priority": 2
+      "priority": 3
     },
     {
-      "id": "scraper.cvnflix",
+      "id": "plugin.scraper.cvnflix",
       "name": "onrcvndev",
       "description": "onrcvndev kaynakları.",
       "manifest": "https://raw.githubusercontent.com/onrcvndev/nuvio-plugin-tr/main/manifest.json",
       "logo": "https://avatars.githubusercontent.com/in/15368?s=64&v=4",
       "pluginType": "scraper",
       "enabled": false,
-      "priority": 3
+      "priority": 4
     }
   ],
    "subtitles": [
