@@ -856,14 +856,24 @@
       "priority": 1
     },
     {
+      "id": "plugin.scraper.tvmatik.4k",
+      "name": "TVMatik 4K",
+      "description": "TVMatik 4K kaynakları.",
+      "manifest": "https://raw.githubusercontent.com/TVMatikApp/tmp/refs/heads/main/sys/manifest.json",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "pluginType": "scraper",
+      "enabled": true,
+      "priority": 2
+    },
+    {
       "id": "plugin.scraper.justelemir",
       "name": "Justelemir",
       "description": "Justelemir kaynakları.",
       "manifest": "https://raw.githubusercontent.com/justemir84/justiesel-84/refs/heads/main/manifest.json",
       "logo": "https://avatars.githubusercontent.com/u/99847357?v=4",
       "pluginType": "scraper",
-      "enabled": true,
-      "priority": 2
+      "enabled": false,
+      "priority": 3
     },
     {
       "id": "plugin.scraper.bigbullapp",
@@ -873,7 +883,7 @@
       "logo": "https://avatars.githubusercontent.com/u/99847357?v=4",
       "pluginType": "scraper",
       "enabled": false,
-      "priority": 3
+      "priority": 4
     },
     {
       "id": "plugin.scraper.cvnflix",
@@ -883,7 +893,7 @@
       "logo": "https://avatars.githubusercontent.com/in/15368?s=64&v=4",
       "pluginType": "scraper",
       "enabled": false,
-      "priority": 4
+      "priority": 5
     }
   ],
    "subtitles": [
