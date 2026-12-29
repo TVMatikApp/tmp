@@ -1,0 +1,120 @@
+{
+  "id": "app.tvmatik.4k.plugins",
+  "name": "TVMatik 4k",
+  "description": "TVMatik 4k eklenti deposu",
+  "logo": "https://avatars.githubusercontent.com/u/344905757?v=4",
+  "background": "https://raw.githubusercontent.com/TVMatikApp/tmp/refs/heads/main/img/banner.png",
+  "version": "0.1.0", 
+  "appEnabled": "true",
+  "author": "tvmatik",
+  "scrapers": [
+    {
+      "id": "plugin.scraper.penguplay",
+      "name": "PenguPlay 4K",
+      "description": "PenguPlay",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "penguplay.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.plavio",
+      "name": "Plavio 4K",
+      "description": "Plavio",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "plavio.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.pencari-movies",
+      "name": "Pencari Movies 4K",
+      "description": "Pencari Movies",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "pencari-movies.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.111477",
+      "name": "111477 4K",
+      "description": "111477",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "111477.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.moviezz",
+      "name": "Moviezz 4K",
+      "description": "Moviezz",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "moviezz.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.hdhub",
+      "name": "HDHub 4K",
+      "description": "HDHub",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "hdhub.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.webstreamr",
+      "name": "WebStreamr 4K",
+      "description": "WebStreamr",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "webstreamr.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["en"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.fenixflix",
+      "name": "FenixFlix 4K",
+      "description": "FenixFlix",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "fenixflix.js",
+      "enabled": true,
+      "supportedTypes": ["movie", "series"],
+      "contentLanguage": ["pt"],
+      "supportsStreams": true
+    },
+    {
+      "id": "plugin.scraper.kingcine",
+      "name": "KingCine 4K",
+      "description": "KingCine",
+      "logo": "https://avatars.githubusercontent.com/u/344911087?s=200&v=4",
+      "version": "0.1.0",
+      "filename": "kingcine.js",
+      "enabled": true,
+      "supportedTypes": ["movie"],
+      "contentLanguage": ["pt"],
+      "supportsStreams": true
+    }
+  ]
+}
